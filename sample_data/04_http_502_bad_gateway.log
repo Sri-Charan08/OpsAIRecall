@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T12:05:19.102Z ERROR [api-gateway] nginx: [error] 42#42: *9182 upstream prematurely closed connection while reading response header from upstream, client: 10.14.2.9, server: api.internal, request: "GET /api/v1/catalog/search HTTP/1.1", upstream: "http://10.14.8.22:8080/api/v1/catalog/search"
+2026-12-16T12:05:19.105Z ERROR [api-gateway] HTTP 502 Bad Gateway returned to client
+2026-12-16T12:05:20.008Z ERROR [api-gateway] nginx: [error] 42#42: *9185 connect() failed (111: Connection refused) while connecting to upstream http://10.14.8.22:8080
+2026-12-16T12:05:20.009Z ERROR [api-gateway] HTTP 502 Bad Gateway returned to client

@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T08:50:12.001Z INFO  [ci-deployer] Starting rollout deployment for inventory-service:v2.14.0
+2026-12-16T08:51:40.220Z ERROR [inventory-service] Healthcheck failed on GET /healthz (status=503) after 30s
+2026-12-16T08:51:41.000Z ERROR [ci-deployer] Alembic migration failed: column "warehouse_zone" already exists
+2026-12-16T08:51:41.500Z CRITICAL [ci-deployer] Deployment failed and rolled back to inventory-service:v2.13.4

@@ -1,0 +1,7 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T09:44:50.212Z SEVERE [analytics-worker] java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOf(Arrays.java:3512)
+	at com.opsrecall.export.CsvReportBuilder.serializeRows(CsvReportBuilder.java:144)
+	at com.opsrecall.export.ExportController.runJob(ExportController.java:63)
+2026-12-16T09:44:51.004Z ERROR [analytics-worker] JVM GC overhead limit exceeded (-Xmx512m configured)
+2026-12-16T09:44:51.510Z FATAL [analytics-worker] Process terminated with OutOfMemoryError

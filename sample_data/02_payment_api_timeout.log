@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T14:38:10.044Z ERROR [payment-service] httpx.ReadTimeout: Payment gateway request timed out after 15000ms (POST https://api.gateway.example/v2/charges)
+2026-12-16T14:38:10.045Z WARN  [payment-service] Authorization: Bearer sk_live_demo_99887766554433221100aabbcc
+2026-12-16T14:38:11.210Z ERROR [payment-service] PaymentGatewayTimeout: Upstream processor failed to respond within SLA window
+2026-12-16T14:38:12.011Z ERROR [payment-service] httpx.ReadTimeout: Payment gateway request timed out after 15000ms
+2026-12-16T14:38:12.400Z ERROR [payment-service] HTTP 504 Gateway Timeout returned for order_id=ord_99182

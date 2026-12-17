@@ -1,0 +1,8 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T14:12:03.112Z ERROR [checkout-service] sqlalchemy.pool.impl.QueuePool - Connection acquisition timeout after 30.0s (pool_size=10, max_overflow=5, checked_out=15)
+2026-12-16T14:12:03.115Z ERROR [checkout-service] psycopg2.OperationalError: FATAL: remaining connection slots are reserved for non-replication superuser connections
+  File "/app/db/session.py", line 48, in get_connection
+  File "/app/services/order_repo.py", line 112, in create_order
+2026-12-16T14:12:04.402Z WARN  [checkout-service] DATABASE_URL=postgresql://app_user:DemoPass123!@pg-prod-01.internal:5432/orders_db
+2026-12-16T14:12:05.890Z ERROR [checkout-service] sqlalchemy.exc.TimeoutError: QueuePool limit of size 10 overflow 5 reached, connection timed out, timeout 30.00
+2026-12-16T14:12:06.101Z ERROR [checkout-service] HTTP 500 Internal Server Error on POST /api/v1/checkout

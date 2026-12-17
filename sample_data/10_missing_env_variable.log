@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T07:22:01.005Z ERROR [notification-worker] KeyError: 'SMTP_RELAY_SECRET' - required environment variable is missing
+  File "/app/config/settings.py", line 29, in load_smtp_config
+  File "/app/main.py", line 14, in startup
+2026-12-16T07:22:01.008Z CRITICAL [notification-worker] Application startup aborted (Exit Code 1)

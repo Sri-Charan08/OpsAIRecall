@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T11:32:18.440Z ERROR [session-gateway] ioredis: ConnectionRefusedError: connect ECONNREFUSED 10.24.8.15:6379
+2026-12-16T11:32:18.442Z ERROR [session-gateway] Error connecting to Redis at redis://default:DemoRedisPwd99@redis-cache.internal:6379/0
+2026-12-16T11:32:19.120Z ERROR [session-gateway] ioredis: ConnectionRefusedError: connect ECONNREFUSED 10.24.8.15:6379
+2026-12-16T11:32:19.900Z ERROR [session-gateway] HTTP 502 Bad Gateway returned to client on GET /api/v1/session

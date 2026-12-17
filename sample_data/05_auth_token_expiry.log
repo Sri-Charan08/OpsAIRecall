@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T13:18:44.501Z ERROR [auth-service] TokenExpiredError: jwt expired at 2026-12-16T13:00:00Z
+  at Object.<anonymous> (/srv/auth/middleware/verifyJwt.js:34:15)
+  at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-12-16T13:18:44.502Z WARN  [auth-service] Failed token validation for token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U
+2026-12-16T13:18:45.100Z ERROR [auth-service] HTTP 401 Unauthorized on POST /api/v1/orders (clock skew or missing refresh flow)

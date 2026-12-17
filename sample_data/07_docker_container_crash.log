@@ -1,0 +1,4 @@
+# SYNTHETIC SAMPLE LOG - FOR DEMONSTRATION ONLY
+2026-12-16T10:15:02.110Z WARN  [kubelet] Container image-processor-5d8f9 in pod image-processor-7b66 exceeded memory limit (1024Mi)
+2026-12-16T10:15:02.400Z ERROR [docker-runtime] Container exited with code 137 (OOMKilled)
+2026-12-16T10:15:03.005Z CRITICAL [kubelet] Back-off restarting failed container image-processor: CrashLoopBackOff
